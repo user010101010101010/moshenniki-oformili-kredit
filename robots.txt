@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://moshenniki-oformili-kredit.ru/sitemap.xml
